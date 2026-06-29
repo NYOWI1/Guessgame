@@ -95,12 +95,12 @@
                 return;
             }
 
-            document.getElementById("guess-value").value = "0";
+            document.getElementById("guess-value").value = "";
             document.getElementById("guess-value").focus();
         }
 
         function endGame() {
-            document.getElementById("guess-value").value = "0";
+            document.getElementById("guess-value").value = "";
             document.getElementById("guess-btn").style.display = "none";
             document.getElementById("restart-btn").style.display = "inline-block";
             document.getElementById("guess-value").focus();
